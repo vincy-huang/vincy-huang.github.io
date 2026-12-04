@@ -1,8 +1,6 @@
-# Vincy Huang · Portfolio
+# Vincy's Site
 
-Static build of the island portfolio. The `site/` folder is the whole website;
-`.github/workflows/deploy.yml` publishes it to GitHub Pages on every push to `main`.
-No build step or Node install is needed.
+This is the repo for hosting my portfolio page.
 
 ## Layout
 
@@ -13,10 +11,6 @@ site/
   .nojekyll          tells Pages to serve files as-is
 .github/workflows/deploy.yml
 ```
-
-## Updating
-
-Replace files in `site/` and push. Each push to `main` redeploys.
 
 ## References
 * Adapted from [island-portfolio
