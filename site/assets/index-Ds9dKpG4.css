@@ -21,3 +21,8 @@
 .case-footer+.source-note{margin-top:-12px}
 
 .channel-link{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;letter-spacing:.3px;color:#5c7e73}@media(min-width:1650px){.channel-link{font-size:13px}}
+
+/* header name: +1pt and centred on the v mark */
+.brand-copy small:empty{display:none}
+.brand-copy{font-size:16.33px;line-height:1.2;padding-top:0;position:relative;top:2.5px}
+@media(max-width:700px){.brand-copy{font-size:14.33px;padding-top:0;top:-2px}}
